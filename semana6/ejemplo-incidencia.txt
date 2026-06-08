@@ -1,0 +1,6 @@
+Ejemplo de incidencia: 
+
+{
+  "tipo": "Basuras",
+  "descripcion": "Los vecinos reportan acumulación de basura en la esquina del barrio."
+}
